@@ -1,0 +1,20 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import BlurEffect from "@/components/shared/BlurEffect.astro";
+import Footer from "@/components/shared/Footer.astro";
+import ListProjects051b45 from "@/components/cms/ListProjects051b45.astro";
+import ListProjects621146 from "@/components/cms/ListProjects621146.astro";
+import ListProjectsCe7442 from "@/components/cms/ListProjectsCe7442.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import PageOverlay from "@/components/shared/PageOverlay.astro";
+import S01HeroMain from "@/components/sections/home/S01HeroMain.astro";
+import S02Section from "@/components/sections/home/S02Section.astro";
+const all_projects = (await getCollection("projects", (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const list0 = ["core-vision", "form-grid"].map((id) => all_projects.find((p) => p.id === id)).filter((p) => p !== undefined);
+const list1 = all_projects.slice(3, 5);
+const list2 = all_projects.slice(0, 1);
+---
+<Layout route="/" title="" description="">
+<BlurEffect cls="blur-effect" /><Navigation cls="navigation-top" /><div class="main-content"><S01HeroMain /><div class="rounder-wrapper" data-w-id="4bdbb506-a6d6-dbae-99f6-af4c40674abc"><div class="circle-animation"><div class="cirle-bg-color"></div></div></div><S02Section /><div class="rounder-wrapper" data-w-id="7ec669c7-2cff-0639-aef8-8966829bf533"><div class="circle-animation bottom"><div class="cirle-bg-color"></div></div></div><section class="section normal"><div class="container"><div><h2 class="small-title big">WORK<span class="kllapa">(05)</span></h2></div><div class="divider-xxl"></div><div><ListProjectsCe7442 items={list0} /></div><div class="divider-xl make-10"></div><ListProjects621146 items={list1} /><div class="divider-xl make-10"></div><ListProjects051b45 items={list2} /></div></section><div class="rounder-wrapper" data-w-id="c2387567-d701-0a7d-03ef-8bb9bbe2e7f8"><div class="circle-animation bottom"><div class="cirle-bg-color _01"></div></div></div><Footer cls="footer" /></div><PageOverlay cls="page-overlay-main" />
+</Layout>

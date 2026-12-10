@@ -1,0 +1,12 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import BlurEffect from "@/components/shared/BlurEffect.astro";
+import Footer from "@/components/shared/Footer.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import PageOverlay from "@/components/shared/PageOverlay.astro";
+import S01HeroMainForInner from "@/components/sections/about/S01HeroMainForInner.astro";
+import S02SectionNormal from "@/components/sections/about/S02SectionNormal.astro";
+---
+<Layout route="/about" title="About" description="">
+<BlurEffect cls="blur-effect" /><Navigation cls="navigation-top" /><div class="main-content"><S01HeroMainForInner /><div class="rounder-wrapper" data-w-id="f101dd4b-eafd-1a2a-6599-4fa4c89aa213"><div class="circle-animation"><div class="cirle-bg-color _02"></div></div></div><section class="section blue"><div class="container"><div class="about-wrapper"><p class="subhead animation change-text">From Tokyo to San Francisco, KAI FOX is a digital designer known for merging minimal aesthetics with innovative ideas. A digital designer focused on creating clean, modern, and functional visual experiences.<br/><br/>His work blends minimal aesthetics with strong typography and structured layouts.He specializes in UI design, branding, and interactive digital products.Always exploring new ways to combine creativity with technology.</p></div></div></section><div class="rounder-wrapper" data-w-id="f101dd4b-eafd-1a2a-6599-4fa4c89aa22a"><div class="circle-animation bottom"><div class="cirle-bg-color _02"></div></div></div><S02SectionNormal /><div class="rounder-wrapper" data-w-id="f101dd4b-eafd-1a2a-6599-4fa4c89aa274"><div class="circle-animation bottom"><div class="cirle-bg-color _01"></div></div></div><Footer cls="footer" /></div><PageOverlay cls="page-overlay-main" />
+</Layout>

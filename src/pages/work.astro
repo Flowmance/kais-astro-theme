@@ -1,0 +1,14 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import BlurEffect from "@/components/shared/BlurEffect.astro";
+import Footer from "@/components/shared/Footer.astro";
+import ListProjectsAb6abc from "@/components/cms/ListProjectsAb6abc.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import PageOverlay from "@/components/shared/PageOverlay.astro";
+const all_projects = (await getCollection("projects", (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const list0 = all_projects.slice(0, 5);
+---
+<Layout route="/work" title="Work" description="">
+<BlurEffect cls="blur-effect" /><Navigation cls="navigation-top" /><div class="main-content"><div class="hero-main for-inner"><div class="container"><div><h2 class="small-title big">WORK<span class="kllapa">©26</span></h2></div></div></div><div class="rounder-wrapper" data-w-id="19a596c9-7187-a899-d814-929b3f5a4d4a"><div class="circle-animation"><div class="cirle-bg-color"></div></div></div><section class="section"><div class="container"><div><ListProjectsAb6abc items={list0} /></div></div></section><div class="rounder-wrapper" data-w-id="19a596c9-7187-a899-d814-929b3f5a4dab"><div class="circle-animation bottom"><div class="cirle-bg-color"></div></div></div><Footer cls="footer" /></div><PageOverlay cls="page-overlay-main" />
+</Layout>

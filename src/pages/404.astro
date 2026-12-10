@@ -1,0 +1,13 @@
+---
+/**
+ * 404 (patch, 2026-11-14): the original template's own 404 page (live /404), same markup, classes and interactions;
+ * shared parts come from src/components/shared/. Hosts serve dist/404.html for unknown URLs.
+ */
+import Layout from "@/layouts/Layout.astro";
+import BlurEffect from "@/components/shared/BlurEffect.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import Footer from "@/components/shared/Footer.astro";
+---
+<Layout route="/404" pageId="69b414d8042ee424411250bf" title="Page Not Found" description="">
+<BlurEffect cls="blur-effect" /><Navigation cls="navigation-top" /><div class="utility-page-wrap"><div class="utility-page-content"><h2 class="_404">404 Error Page</h2><div><p>The page you are looking for doesn't exist or has been moved</p></div><div class="divider-s"></div><div><a class="button w-button" href="/work">Back to Works</a></div></div></div><div class="rounder-wrapper" data-w-id="267e69a5-5eb1-d4ea-0c20-3d3f4289a843"><div class="circle-animation bottom"><div class="cirle-bg-color _01"></div></div></div><Footer cls="footer" />
+</Layout>

@@ -1,0 +1,6 @@
+---
+/** Shared on every page: .page-overlay-main (original markup). */
+interface Props { cls?: string }
+const { cls = "page-overlay-main" } = Astro.props;
+---
+<div class={cls}></div>

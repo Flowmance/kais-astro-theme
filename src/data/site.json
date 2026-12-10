@@ -1,0 +1,9 @@
+{
+ "siteId": "69b414d8042ee424411250da",
+ "favicon": "/assets/images/logo-small.jpg",
+ "touchIcon": "/assets/images/logo.png",
+ "bodyClass": "",
+ "cms": {
+  "/project/": "projects"
+ }
+}

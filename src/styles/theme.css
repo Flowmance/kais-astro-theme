@@ -1,0 +1,18 @@
+/* Additions to the original stylesheet (kept minimal). */
+@media (prefers-reduced-motion: reduce) {
+  html.lenis, html.lenis body { height: auto; }
+}
+/* Video lightbox (replaces Webflow's lightbox runtime). */
+.mono-lightbox { position: fixed; inset: 0; z-index: 100000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.9); }
+.mono-lightbox iframe { width: min(90vw, 160vh); aspect-ratio: 16 / 9; border: 0; }
+.mono-lightbox button { position: absolute; top: 16px; right: 20px; font-size: 40px; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer; }
+/* Screen-reader-only text (added next to split text; invisible). */
+.mono-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* Lenis (smooth scroll) base rules. */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+/* Webflow Ecommerce: the live site hides "Buy Now" (checkout off); same here. */
+.w-commerce-commercebuynowbutton { display: none; }

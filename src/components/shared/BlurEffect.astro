@@ -1,0 +1,6 @@
+---
+/** Shared on every page: .blur-effect (original markup). */
+interface Props { cls?: string }
+const { cls = "blur-effect" } = Astro.props;
+---
+<div class={cls}></div>

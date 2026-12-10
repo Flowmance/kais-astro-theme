@@ -1,0 +1,7 @@
+---
+/** CMS list (projects): the original first item is the template for every entry. */
+import type { CollectionEntry } from "astro:content";
+interface Props { items: CollectionEntry<"projects">[] }
+const { items } = Astro.props;
+---
+<div class="w-dyn-list"><div class="work-grid-1 center w-dyn-items" role="list">{items.map((p, idx) => (<div class="w-dyn-item" role="listitem"><a aria-label="Dark Frame" class="work-wrapper-main w-inline-block" href={`/project/${p.id}/`}><div class="photo-wrok-main"><div class="project-circle-text"><img alt="" class={p.data.cardLogo?.src ? "logo-image" : "logo-image w-dyn-bind-empty"} height="600" loading="lazy" sizes={p.data.cardLogo?.sizes || undefined} src={p.data.cardLogo?.src} srcset={p.data.cardLogo?.srcset || undefined} style="height:auto" width="600"/></div><img alt="" class={p.data.cardPhoto?.src ? "work-photo" : "work-photo w-dyn-bind-empty"} fetchpriority={idx === 0 ? "high" : undefined} height="1279" loading={idx === 0 ? "eager" : "lazy"} sizes={p.data.cardPhoto?.sizes || undefined} src={p.data.cardPhoto?.src} srcset={p.data.cardPhoto?.srcset || undefined} style="height:auto" width="1920"/></div><div class="work-overlay first half"></div><div class="arrow-work"><img alt="" loading="lazy" src={p.data.cards?.["img"]?.src ?? "/assets/images/right-down-2.webp"} width="18"/></div></a><div class="work-text-wrapper"><h2 class="work-text">{p.data.title}</h2><div class="txt-flex"><h2 class="work-text other-font">©</h2><h2 class="work-text">{p.data.year}</h2></div></div></div>))}</div></div>
