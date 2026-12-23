@@ -2170,7 +2170,7 @@ blockquote {
   text-decoration: none;
   transition: all .2s;
   overflow: visible;
-  box-shadow: 0 2px 5px #1925aa05, -1.1px 1.2px .1px #1925aa03, -2.2px 2.4px .3px #1925aa05, -3.3px 3.7px .5px #1925aa05, -4.6px 5.1px .7px #1925aa08, -6px 6.6px .9px #1925aa08, -7.6px 8.4px 1.3px #1925aa08, -9.5px 10.5px 1.8px #1925aa08, -11.8px 13px 2.4px #1925aa08, -14.7px 16.2px 3.2px #1925aa08, -18.3px 20.2px 4.4px #1925aa0a, -23px 25.4px 6px #1925aa0a, -29.3px 32.3px 8.2px #1925aa0a, -37.8px 41.8px 11.3px #1925aa0a, -49.9px 55.1px 15.9px #1925aa0a;
+  box-shadow: 0 2px 5px color-mix(in srgb, var(--colors--first-color) 1.96%, transparent), -1.1px 1.2px .1px color-mix(in srgb, var(--colors--first-color) 1.18%, transparent), -2.2px 2.4px .3px color-mix(in srgb, var(--colors--first-color) 1.96%, transparent), -3.3px 3.7px .5px color-mix(in srgb, var(--colors--first-color) 1.96%, transparent), -4.6px 5.1px .7px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -6px 6.6px .9px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -7.6px 8.4px 1.3px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -9.5px 10.5px 1.8px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -11.8px 13px 2.4px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -14.7px 16.2px 3.2px color-mix(in srgb, var(--colors--first-color) 3.14%, transparent), -18.3px 20.2px 4.4px color-mix(in srgb, var(--colors--first-color) 3.92%, transparent), -23px 25.4px 6px color-mix(in srgb, var(--colors--first-color) 3.92%, transparent), -29.3px 32.3px 8.2px color-mix(in srgb, var(--colors--first-color) 3.92%, transparent), -37.8px 41.8px 11.3px color-mix(in srgb, var(--colors--first-color) 3.92%, transparent), -49.9px 55.1px 15.9px color-mix(in srgb, var(--colors--first-color) 3.92%, transparent);
 }
 
 .button:hover {
@@ -2713,7 +2713,7 @@ blockquote {
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
   pointer-events: none;
-  background-color: #1925aa1a;
+  background-color: color-mix(in srgb, var(--colors--first-color) 10.20%, transparent);
   position: fixed;
   inset: 0%;
 }
@@ -3950,9 +3950,7 @@ blockquote {
 
 @media screen and (max-width: 991px) {
   body {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -3965,33 +3963,25 @@ blockquote {
     --font--h6: .9rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 15rem;
     --footer-title: 12rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
@@ -4166,9 +4156,7 @@ blockquote {
   }
 
   .name-heading._02 {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4181,33 +4169,25 @@ blockquote {
     --font--h6: .9rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 15rem;
     --footer-title: 12rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
@@ -4223,9 +4203,7 @@ blockquote {
   }
 
   .name-heading._01 {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4238,33 +4216,25 @@ blockquote {
     --font--h6: .9rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 15rem;
     --footer-title: 12rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
@@ -4280,9 +4250,7 @@ blockquote {
   }
 
   .name-heading.white {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4295,33 +4263,25 @@ blockquote {
     --font--h6: .9rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 15rem;
     --footer-title: 12rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
@@ -4433,9 +4393,7 @@ blockquote {
 
 @media screen and (max-width: 767px) {
   body {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4448,33 +4406,25 @@ blockquote {
     --font--h6: .85rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 11rem;
     --footer-title: 10rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
@@ -4603,9 +4553,7 @@ blockquote {
   }
 
   .name-heading._02, .name-heading._01, .name-heading.white {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4618,33 +4566,25 @@ blockquote {
     --font--h6: .85rem;
     --font--work-title: 1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 3rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 11rem;
     --footer-title: 10rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
@@ -4747,9 +4687,7 @@ blockquote {
 
 @media screen and (max-width: 479px) {
   body {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -4762,33 +4700,25 @@ blockquote {
     --font--h6: .85rem;
     --font--work-title: 1.1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 1.9rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 26vw;
     --footer-title: 5.5rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 2.3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
@@ -5004,9 +4934,7 @@ blockquote {
   }
 
   .name-heading._02, .name-heading._01, .name-heading.white {
-    --colors--second-color: #e8e6e0;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #1925aa;
     --button--font-size: 16px;
     --line-height--page-line-height: 1.1;
     --font-weight--500: 500;
@@ -5019,33 +4947,25 @@ blockquote {
     --font--h6: .85rem;
     --font--work-title: 1.1rem;
     --line-height--paragraph-line-height: 1.3;
-    --button--button-color: white;
-    --colors--fourth-color: #1925aa;
     --font-weight--400: 400;
     --page-container--width: 100%;
     --page-container--container-large: 1400px;
-    --colors--footer-color: #f5f3ef;
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Anton, sans-serif;
     --counter-title-2: 3.8rem;
     --page-title: 1.9rem;
     --page-margin--divider-medium: 50px;
     --font-weight--300: 300;
-    --color--first-color: white;
     --line-height--page-line-height-2: .85;
     --button--nav-text: 15px;
-    --color--second-color: #000;
     --work-title: 26vw;
     --footer-title: 5.5rem;
     --font--third-font: Caveat;
     --button--round-corners: 2.2rem;
     --counter-title: 4rem;
     --text-field: .8rem;
-    --colors--third-color: #ffffffb3;
-    --colors--color: #e8e6e0;
     --button--circle-round-corners: 10rem;
     --button--cta-title: 2.3rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size: 40px;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;

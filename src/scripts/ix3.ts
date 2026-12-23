@@ -106,6 +106,29 @@ function splitParts(targets: Element[], cfg: Action["splitText"]): Element[] {
   return out.length ? out : targets;
 }
 
+/** The theme's colour variables in the animation data: "var(--name)", or a see-through step of one: "color-mix(in srgb, var(--name) 20%, transparent)". */
+const VAR_COLOR = /^(?:color-mix\(in srgb, )?var\((--[\w-]+)\)(?: ([\d.]+)%, transparent\))?$/;
+const rgbaOf = new Map<string, number[]>();
+/** GSAP can't start a tween from a CSS variable (it would start from black), so read the colour the variable has on the element. */
+function varColor(value: string, el: Element): string {
+  const [, name, percent] = VAR_COLOR.exec(value)!;
+  const raw = getComputedStyle(el).getPropertyValue(name).trim();
+  if (!raw) return value;
+  let c = rgbaOf.get(raw);
+  if (!c) {
+    // let the browser translate any CSS colour notation (hex, name, hsl, oklch...) to red, green, blue, alpha
+    const probe = document.body.appendChild(document.createElement("i"));
+    probe.style.color = raw;
+    probe.style.color = `color-mix(in srgb, ${raw} 100%, transparent)`;
+    const out = getComputedStyle(probe).color;
+    probe.remove();
+    const n = (out.match(/-?[\d.]+(?:e-?\d+)?/g) ?? []).map(Number);
+    c = [...n.slice(0, 3).map((v) => Math.round(out.startsWith("color(") ? v * 255 : v)), n[3] ?? 1];
+    rgbaOf.set(raw, c);
+  }
+  return `rgba(${c[0]}, ${c[1]}, ${c[2]}, ${+(c[3] * (percent ? +percent / 100 : 1)).toFixed(4)})`;
+}
+
 function tweenConfig(prop: string, values: Record<string, any>) {
   const to: Record<string, any> = {};
   const from: Record<string, any> = {};
@@ -120,8 +143,9 @@ function tweenConfig(prop: string, values: Record<string, any>) {
       if (typeof a === "string") a = parseFloat(a);
       if (typeof b === "string") b = parseFloat(b);
     }
-    if (a != null) to[k] = a;
-    if (b != null) from[k] = b;
+    const live = (x: unknown) => (typeof x === "string" && VAR_COLOR.test(x) ? (_i: number, el: Element) => varColor(x, el) : x);
+    if (a != null) to[k] = live(a);
+    if (b != null) from[k] = live(b);
   }
   return { to, from };
 }

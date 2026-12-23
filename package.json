@@ -1,7 +1,7 @@
 {
   "name": "kais-astro",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "description": "Kai's: a bold one-person portfolio theme for Astro, by Flowmance.",
   "scripts": {
@@ -12,7 +12,7 @@
     "astro": "astro"
   },
   "engines": {
-    "node": "22.x"
+    "node": "^22.23.4 || ^24.0.0"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

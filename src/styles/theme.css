@@ -16,3 +16,28 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth iframe { pointer-events: none; }
 /* Webflow Ecommerce: the live site hides "Buy Now" (checkout off); same here. */
 .w-commerce-commercebuynowbutton { display: none; }
+/* One-colour drawings (arrows, signature, social icons, round text badge) take the main colour: the picture is the mask, the
+   colour comes from --colors--first-color. To show a picture in its own colours, save it under another file name. */
+img:is([src$="/scribbble.webp"], [src$="/sing.webp"], [src$="/insta.webp"], [src$="/x.webp"], [src$="/li.webp"], [src$="/right-down-2.webp"]) {
+  background-color: var(--colors--first-color);
+  object-position: -9999px 0;
+  -webkit-mask: var(--ink) center / 100% 100% no-repeat;
+  mask: var(--ink) center / 100% 100% no-repeat;
+}
+img[src$="/scribbble.webp"] { --ink: url("/assets/images/scribbble.webp"); }
+img[src$="/sing.webp"] { --ink: url("/assets/images/sing-500.png"); }
+img[src$="/insta.webp"] { --ink: url("/assets/images/insta.webp"); }
+img[src$="/x.webp"] { --ink: url("/assets/images/x.webp"); }
+img[src$="/li.webp"] { --ink: url("/assets/images/li.webp"); }
+img[src$="/right-down-2.webp"] { --ink: url("/assets/images/right-down-2.webp"); }
+.circle-text {
+  background-color: var(--colors--first-color);
+  background-image: none;
+  -webkit-mask: url("/assets/images/circle.webp") center / cover no-repeat;
+  mask: url("/assets/images/circle.webp") center / cover no-repeat;
+}
+/* still loaded late, like the other large backgrounds (src/data/lazy-bg.json) */
+html.mono-lazy-bg .circle-text:not(.mono-bg) { background-color: transparent; -webkit-mask-image: none; mask-image: none; }
+/* "Let's Talk" stays on one line and inside the screen at every width (the cap only acts below 346px and from 480 to 627px) */
+.logo-animation-full .name-heading.white { white-space: nowrap; }
+@media screen and (max-width: 767px) { .logo-animation-full .name-heading.white { font-size: min(var(--footer-title), 25.5vw); } }

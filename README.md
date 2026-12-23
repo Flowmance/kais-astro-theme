@@ -18,7 +18,7 @@ A bold one-person portfolio theme in ultramarine and stone: giant condensed type
 
 ## Requirements
 
-- Node.js **22** (LTS): https://nodejs.org
+- Node.js **24** (LTS), or 22.23.4 and newer: https://nodejs.org
 - npm (comes with Node)
 
 ## Get started
@@ -103,7 +103,7 @@ Every page is split into small section components with the original HTML inside:
 
 The build is a static folder (`dist/`). Any static host works.
 
-- **Vercel:** import the repository, framework preset "Astro", build command `npm run build`, output `dist`, Node 22.
+- **Vercel:** import the repository, framework preset "Astro", build command `npm run build`, output `dist`, Node 24.
 - **Netlify:** build command `npm run build`, publish directory `dist`.
 - **Cloudflare Pages:** framework preset "Astro", build command `npm run build`, output `dist`.
 - **Any host:** run `npm run build` and upload the contents of `dist/`.
